@@ -1,0 +1,12 @@
+{
+  "defaultSeverity": "error",
+  "extends": ["tslint:recommended"],
+  "jsRules": {},
+  "rules": {
+    "semicolon": [true, "always"],
+    "quotemark": [true, "double"],
+    "trailing-comma": [false],
+    "object-literal-sort-keys": false
+  },
+  "rulesDirectory": []
+}
